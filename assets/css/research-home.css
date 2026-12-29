@@ -367,6 +367,26 @@ a,summary {
 .research-case-resources .project-metric {
   margin-top:0;
 }
+.research-resource-button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  min-height:32px;
+  padding:5px 12px;
+  border:1px solid var(--accent);
+  border-radius:4px;
+  background:var(--accent);
+  color:#fff;
+  font-weight:600;
+  line-height:1.7;
+}
+.research-resource-button:hover {
+  border-color:var(--ink);
+  background:var(--ink);
+  color:#fff;
+  text-decoration:none;
+}
 .research-applications {
   margin-top:26px;
   padding-top:22px;
